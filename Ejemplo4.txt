@@ -1,0 +1,24 @@
+/*
+Programa 4 de Ejemplo en Minijava
+*/
+class principal {
+    public int main(String[] a) {
+        System.out.println(i);
+	return 0;
+    }
+}
+
+class suma {
+         int num_1,a,b; //Declaracion de varias variables
+         float 5num_2;
+         float suma; 
+	
+	public int nuevo(int s){
+		 @suma=suma++63.+.86*1.3+6.2-10000000000000000000000000000000000000000000000000; //Suma con error
+		 cadena="Esta es una cadena de 2873 caracteres :) ";
+		  num_1=a+b;
+		return 0;
+	}
+        
+         
+}
